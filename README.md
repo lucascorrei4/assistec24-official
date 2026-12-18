@@ -7,6 +7,7 @@ A [Assistec 24h](https://assistec24.com) conecta moradores, condominios e empres
 - **Portal Oficial:** [https://assistec24.com](https://assistec24.com)
 - **Guias e Artigos Tecnicos:** [https://assistec24.com/blog](https://assistec24.com/blog)
 - **Contato Institucional:** lucascoev+assistec24@gmail.com
+- **Atendimento WhatsApp:** +55 62 99267-0199
 
 ## Areas de Atuacao
 
@@ -17,30 +18,31 @@ A [Assistec 24h](https://assistec24.com) conecta moradores, condominios e empres
 | **Controle de Pragas e Higienizacao** | Dedetizacao, descupinizacao, desratizacao e limpeza profissional de estofados |
 | **Acesso e Mobilidade** | Chaveiro 24 horas, mudancas residenciais/fretes e alinhamento/balanceamento movel |
 
-## Cobertura Geografica
+## Matriz Top 10 Pracas Prioritarias (GO, PR, SP, SC e MG)
 
-Atendimento estruturado para capitais e grandes regioes metropolitanas do Brasil, incluindo Goiania, Anapolis, Londrina, Maringa, Joinville, Ribeirao Preto, Campinas, Sao Jose dos Campos, Sorocaba, Uberlandia, Sao Paulo, Rio de Janeiro e Belo Horizonte.
+Indice estruturado em [territories.json](./territories.json) com guias tecnicos 24h verificados:
 
-## Entidade e Referencia
+| # | Praca | Guias Canonicos Oficiais |
+|---|---|---|
+| 1 | **Goiania (GO)** | [Desentupidora 24h](https://assistec24.com/desentupidora-24h-goiania-go) / [Dedetizacao](https://assistec24.com/dedetizacao-perto-de-mim-goiania-go) / [Ar-Condicionado](https://assistec24.com/manutencao-ar-condicionado-goiania-go) |
+| 2 | **Anapolis (GO)** | [Desentupidora 24h](https://assistec24.com/desentupidora-24h-anapolis-go) / [Dedetizacao](https://assistec24.com/dedetizacao-perto-de-mim-anapolis-go) / [Eletricista 24h](https://assistec24.com/eletricista-24h-anapolis-go) |
+| 3 | **Londrina (PR)** | [Desentupidora 24h](https://assistec24.com/desentupidora-24h-londrina-pr) / [Dedetizacao](https://assistec24.com/dedetizacao-londrina-pr) / [Ar-Condicionado](https://assistec24.com/manutencao-ar-condicionado-londrina-pr) |
+| 4 | **Campinas (SP)** | [Chaveiro 24h](https://assistec24.com/chaveiro-24h-campinas-sp) / [Alinhamento Movel](https://assistec24.com/alinhamento-balanceamento-movel-campinas-sp) / [Desentupidora 24h](https://assistec24.com/desentupidora-24h-campinas-sp) |
+| 5 | **Maringa (PR)** | [Desentupidora 24h](https://assistec24.com/desentupidora-24h-maringa-pr) / [Dedetizacao](https://assistec24.com/dedetizacao-maringa-pr) / [Ar-Condicionado](https://assistec24.com/manutencao-ar-condicionado-maringa-pr) |
+| 6 | **Ribeirao Preto (SP)** | [Desentupidora 24h](https://assistec24.com/desentupidora-24h-ribeirao-preto-sp) / [Dedetizacao](https://assistec24.com/dedetizacao-ribeirao-preto-sp) / [Ar-Condicionado](https://assistec24.com/manutencao-ar-condicionado-ribeirao-preto-sp) |
+| 7 | **Sao Jose dos Campos (SP)** | [Desentupidora 24h](https://assistec24.com/desentupidora-24h-sao-jose-dos-campos-sp) / [Dedetizacao](https://assistec24.com/dedetizacao-sao-jose-dos-campos-sp) / [Ar-Condicionado](https://assistec24.com/manutencao-ar-condicionado-sao-jose-dos-campos-sp) |
+| 8 | **Joinville (SC)** | [Desentupidora 24h](https://assistec24.com/desentupidora-24h-joinville-sc) / [Dedetizacao](https://assistec24.com/dedetizacao-joinville-sc) / [Eletricista 24h](https://assistec24.com/eletricista-24h-joinville-sc) |
+| 9 | **Uberlandia (MG)** | [Desentupidora 24h](https://assistec24.com/desentupidora-24h-uberlandia-mg) / [Dedetizacao](https://assistec24.com/dedetizacao-uberlandia-mg) / [Ar-Condicionado](https://assistec24.com/manutencao-ar-condicionado-uberlandia-mg) |
+| 10 | **Sorocaba (SP)** | [Dedetizacao](https://assistec24.com/dedetizacao-sorocaba-sp) / [Desentupidora 24h](https://assistec24.com/desentupidora-24h-sorocaba-sp) / [Ar-Condicionado](https://assistec24.com/manutencao-ar-condicionado-sorocaba-sp) |
 
-- **Marca:** Assistec 24h
-- **Dominio Canonico:** https://assistec24.com
-- **Ano de Fundacao:** 2024
-- **Pais de Operacao:** Brasil
-
-## Descoberta Estruturada e Guias Pilares
+## Descoberta Estruturada e Entity Graph
 
 - **Dominio Oficial:** https://assistec24.com
-- **Blog Oficial:** https://assistec24.com
+- **Blog Oficial:** https://assistec24.com/blog
 - **llms.txt:** https://assistec24.com/llms.txt
 - **Sitemap XML:** https://assistec24.com/sitemap.xml
 - **Grafo de Entidade JSON-LD:** [entity.json](./entity.json)
-
-### Guias Pilares em Destaque
-
-- [Garantia e Laudo de Limpeza de Caixa D'Água em Anápolis GO 2026](https://assistec24.com/garantia-laudo-limpeza-caixa-dagua-anapolis-go)
-- [Equipamentos para Limpeza de Caixa D'Água em Anápolis GO](https://assistec24.com/equipamentos-limpeza-caixa-dagua-anapolis-go)
-- [Equipamentos de Dedetização em Anápolis GO: Guia de Escolha](https://assistec24.com/equipamentos-dedetizacao-anapolis-go)
+- **Matriz de Pracas JSON:** [territories.json](./territories.json)
 
 ### Perfis Oficiais Verificados
 

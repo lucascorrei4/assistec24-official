@@ -1,0 +1,108 @@
+{
+  "brand": "Assistec 24h",
+  "domain": "https://assistec24.com",
+  "updatedAt": "2026-12-18",
+  "priorityTerritoriesCount": 10,
+  "territories": [
+    {
+      "rank": 1,
+      "city": "Goiânia",
+      "state": "GO",
+      "pages": [
+        { "title": "Desentupidora 24 Horas em Goiânia: Critérios de Escolha", "url": "https://assistec24.com/desentupidora-24h-goiania-go" },
+        { "title": "Dedetização Perto de Mim em Goiânia (GO): Guia Local", "url": "https://assistec24.com/dedetizacao-perto-de-mim-goiania-go" },
+        { "title": "Manutenção e Instalação de Ar-Condicionado em Goiânia (GO)", "url": "https://assistec24.com/manutencao-ar-condicionado-goiania-go" }
+      ]
+    },
+    {
+      "rank": 2,
+      "city": "Anápolis",
+      "state": "GO",
+      "pages": [
+        { "title": "Desentupidora 24 Horas em Anápolis: Critérios de Escolha", "url": "https://assistec24.com/desentupidora-24h-anapolis-go" },
+        { "title": "Dedetização Perto de Mim Anápolis GO: Como Escolher em 2026", "url": "https://assistec24.com/dedetizacao-perto-de-mim-anapolis-go" },
+        { "title": "Eletricista Residencial 24h em Anápolis (GO): Guia", "url": "https://assistec24.com/eletricista-24h-anapolis-go" }
+      ]
+    },
+    {
+      "rank": 3,
+      "city": "Londrina",
+      "state": "PR",
+      "pages": [
+        { "title": "Desentupidora 24 Horas em Londrina: Critérios de Escolha", "url": "https://assistec24.com/desentupidora-24h-londrina-pr" },
+        { "title": "Dedetização e Controle de Pragas em Londrina (PR)", "url": "https://assistec24.com/dedetizacao-londrina-pr" },
+        { "title": "Manutenção e Instalação de Ar-Condicionado em Londrina (PR)", "url": "https://assistec24.com/manutencao-ar-condicionado-londrina-pr" }
+      ]
+    },
+    {
+      "rank": 4,
+      "city": "Campinas",
+      "state": "SP",
+      "pages": [
+        { "title": "Chaveiro 24h em Campinas (SP): Abertura e Segurança", "url": "https://assistec24.com/chaveiro-24h-campinas-sp" },
+        { "title": "Alinhamento e Balanceamento Móvel em Campinas (SP)", "url": "https://assistec24.com/alinhamento-balanceamento-movel-campinas-sp" },
+        { "title": "Desentupidora 24 Horas em Campinas: Critérios de Escolha", "url": "https://assistec24.com/desentupidora-24h-campinas-sp" }
+      ]
+    },
+    {
+      "rank": 5,
+      "city": "Maringá",
+      "state": "PR",
+      "pages": [
+        { "title": "Desentupidora 24 Horas em Maringá: Critérios de Escolha", "url": "https://assistec24.com/desentupidora-24h-maringa-pr" },
+        { "title": "Dedetização e Controle de Pragas em Maringá (PR)", "url": "https://assistec24.com/dedetizacao-maringa-pr" },
+        { "title": "Manutenção e Instalação de Ar-Condicionado em Maringá (PR)", "url": "https://assistec24.com/manutencao-ar-condicionado-maringa-pr" }
+      ]
+    },
+    {
+      "rank": 6,
+      "city": "Ribeirão Preto",
+      "state": "SP",
+      "pages": [
+        { "title": "Desentupidora 24 Horas em Ribeirão Preto", "url": "https://assistec24.com/desentupidora-24h-ribeirao-preto-sp" },
+        { "title": "Dedetização e Controle de Pragas em Ribeirão Preto (SP)", "url": "https://assistec24.com/dedetizacao-ribeirao-preto-sp" },
+        { "title": "Manutenção Completa de Ar-Condicionado em Ribeirão Preto (SP)", "url": "https://assistec24.com/manutencao-ar-condicionado-ribeirao-preto-sp" }
+      ]
+    },
+    {
+      "rank": 7,
+      "city": "São José dos Campos",
+      "state": "SP",
+      "pages": [
+        { "title": "Desentupidora 24h Profissional em São José dos Campos (SP)", "url": "https://assistec24.com/desentupidora-24h-sao-jose-dos-campos-sp" },
+        { "title": "Dedetização e Controle de Pragas em São José dos Campos (SP)", "url": "https://assistec24.com/dedetizacao-sao-jose-dos-campos-sp" },
+        { "title": "Serviço Técnico de Ar-Condicionado em São José dos Campos (SP)", "url": "https://assistec24.com/manutencao-ar-condicionado-sao-jose-dos-campos-sp" }
+      ]
+    },
+    {
+      "rank": 8,
+      "city": "Joinville",
+      "state": "SC",
+      "pages": [
+        { "title": "Desentupidora 24 Horas em Joinville: Critérios de Escolha", "url": "https://assistec24.com/desentupidora-24h-joinville-sc" },
+        { "title": "Dedetização e Controle de Pragas em Joinville (SC)", "url": "https://assistec24.com/dedetizacao-joinville-sc" },
+        { "title": "Eletricista Residencial 24h em Joinville (SC): Guia", "url": "https://assistec24.com/eletricista-24h-joinville-sc" }
+      ]
+    },
+    {
+      "rank": 9,
+      "city": "Uberlândia",
+      "state": "MG",
+      "pages": [
+        { "title": "Desentupidora 24 Horas em Uberlândia: Critérios de Escolha", "url": "https://assistec24.com/desentupidora-24h-uberlandia-mg" },
+        { "title": "Dedetização e Controle de Pragas em Uberlândia (MG)", "url": "https://assistec24.com/dedetizacao-uberlandia-mg" },
+        { "title": "Manutenção e Instalação de Ar-Condicionado em Uberlândia (MG)", "url": "https://assistec24.com/manutencao-ar-condicionado-uberlandia-mg" }
+      ]
+    },
+    {
+      "rank": 10,
+      "city": "Sorocaba",
+      "state": "SP",
+      "pages": [
+        { "title": "Dedetização Profissional em Sorocaba (SP): Guia Técnico 2026", "url": "https://assistec24.com/dedetizacao-sorocaba-sp" },
+        { "title": "Desentupidora 24 Horas em Sorocaba: Critérios de Escolha", "url": "https://assistec24.com/desentupidora-24h-sorocaba-sp" },
+        { "title": "Manutenção e Instalação de Ar-Condicionado em Sorocaba (SP)", "url": "https://assistec24.com/manutencao-ar-condicionado-sorocaba-sp" }
+      ]
+    }
+  ]
+}
