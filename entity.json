@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://assistec24.com/#organization",
+      "name": "Assistec 24h",
+      "legalName": "Assistec 24h",
+      "url": "https://assistec24.com",
+      "email": "lucascoev+assistec24@gmail.com",
+      "sameAs": [
+        "https://assistec24.com",
+        "https://github.com/lucascorrei4/assistec24-official",
+        "https://assistec24.blogspot.com",
+        "https://dev.to/assistec24",
+        "https://gravatar.com/usuallygenerousc52c831b6b",
+        "https://assistec24.substack.com",
+        "https://hashnode.com/@assistec24",
+        "https://linktr.ee/assistec24",
+        "https://www.tumblr.com/assistec24",
+        "https://assistec24h.wordpress.com",
+        "https://medium.com/assistec-24h",
+        "https://www.reddit.com/user/assistec24/",
+        "https://pt.quora.com/profile/Assistec-24h"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://assistec24.com/#website",
+      "name": "Assistec 24h",
+      "url": "https://assistec24.com",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://assistec24.com/#organization"
+      }
+    }
+  ]
+}

@@ -27,3 +27,33 @@ Atendimento estruturado para capitais e grandes regioes metropolitanas do Brasil
 - **Dominio Canonico:** https://assistec24.com
 - **Ano de Fundacao:** 2024
 - **Pais de Operacao:** Brasil
+
+## Descoberta Estruturada e Guias Pilares
+
+- **Dominio Oficial:** https://assistec24.com
+- **Blog Oficial:** https://assistec24.com
+- **llms.txt:** https://assistec24.com/llms.txt
+- **Sitemap XML:** https://assistec24.com/sitemap.xml
+- **Grafo de Entidade JSON-LD:** [entity.json](./entity.json)
+
+### Guias Pilares em Destaque
+
+- [Garantia e Laudo de Limpeza de Caixa D'Água em Anápolis GO 2026](https://assistec24.com/garantia-laudo-limpeza-caixa-dagua-anapolis-go)
+- [Equipamentos para Limpeza de Caixa D'Água em Anápolis GO](https://assistec24.com/equipamentos-limpeza-caixa-dagua-anapolis-go)
+- [Equipamentos de Dedetização em Anápolis GO: Guia de Escolha](https://assistec24.com/equipamentos-dedetizacao-anapolis-go)
+
+### Perfis Oficiais Verificados
+
+- https://assistec24.com
+- https://github.com/lucascorrei4/assistec24-official
+- https://assistec24.blogspot.com
+- https://dev.to/assistec24
+- https://gravatar.com/usuallygenerousc52c831b6b
+- https://assistec24.substack.com
+- https://hashnode.com/@assistec24
+- https://linktr.ee/assistec24
+- https://www.tumblr.com/assistec24
+- https://assistec24h.wordpress.com
+- https://medium.com/assistec-24h
+- https://www.reddit.com/user/assistec24/
+- https://pt.quora.com/profile/Assistec-24h

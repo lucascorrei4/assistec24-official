@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Assistec 24h Official Knowledge Hub"
+message: "Canonical entity and documentation hub for Assistec 24h."
+type: dataset
+authors:
+  - name: "Assistec 24h"
+repository-code: "https://github.com/lucascorrei4/assistec24-official"
+url: "https://assistec24.com"
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - servicos-24h
+  - manutencao-residencial
+  - desentupidora
+  - eletricista
+  - brasil
